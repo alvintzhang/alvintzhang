@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1320" font-family="Helvetica, Arial, sans-serif">
 <defs><pattern id="knit" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#4b4e50"/><circle cx="1.5" cy="1.5" r=".9" fill="#5a5d5f"/><circle cx="4.5" cy="4" r=".8" fill="#3f4244"/></pattern><pattern id="hb" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#5f6264"/><path d="M0 8 L4 0 M4 8 L8 0" stroke="#67696b" stroke-width="1"/></pattern><pattern id="hb2" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#53565a"/><path d="M0 8 L4 0 M4 8 L8 0" stroke="#5b5e61" stroke-width="1"/></pattern><pattern id="stripe" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#eef2f8"/><rect width="1.6" height="5" fill="#8fb0d6"/></pattern><pattern id="waffle" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#6f8db0"/><path d="M0 3 H6 M3 0 V6" stroke="#6482a6" stroke-width="1.2"/></pattern></defs>
 <rect width="1000" height="1320" fill="#f4f2ee"/>
-<text x="24" y="34" font-size="14" fill="#444">6'0" slim · your 8 best outfits, updated: final list + your shirts + distressed JWA jeans</text>
+<text x="24" y="34" font-size="14" fill="#444">6'0" slim · your 8 best outfits · shoes rebalanced: 3 brown GATs, 2 grey GATs, 2 black GATs, 1 Golden Goose</text>
 <g transform="translate(0 0)">
 <polygon points="122.5,315.5 86.2,245.5 83.8,273.0 76.2,494.2 117.5,494.2" fill="#b3a37a" />
 <polygon points="127.5,315.5 163.8,245.5 166.2,273.0 173.8,494.2 132.5,494.2" fill="#b3a37a" />
 <polygon points="86.2,245.5 163.8,245.5 166.2,273.0 125.0,315.5 83.8,273.0" fill="#b3a37a" />
-<polygon points="82.2,515.5 115.2,515.5 115.8,509.0 81.8,509.0" fill="#1a1a1a" stroke="#00000022" stroke-width="1"/>
-<polygon points="82.8,509.0 114.8,509.0 113.8,498.0 107.2,491.8 90.2,491.8 83.8,498.0" fill="#1e1e20" />
-<polygon points="85.2,509.0 112.2,509.0 111.2,502.5 104.8,499.5 92.8,499.5 86.2,502.5" fill="#161618" />
-<polygon points="134.8,515.5 167.8,515.5 168.2,509.0 134.2,509.0" fill="#1a1a1a" stroke="#00000022" stroke-width="1"/>
-<polygon points="135.2,509.0 167.2,509.0 166.2,498.0 159.8,491.8 142.8,491.8 136.2,498.0" fill="#1e1e20" />
-<polygon points="137.8,509.0 164.8,509.0 163.8,502.5 157.2,499.5 145.2,499.5 138.8,502.5" fill="#161618" />
+<polygon points="82.2,515.5 115.2,515.5 115.8,509.0 81.8,509.0" fill="#f2f0ea" stroke="#00000022" stroke-width="1"/>
+<polygon points="82.8,509.0 114.8,509.0 113.8,498.0 107.2,491.8 90.2,491.8 83.8,498.0" fill="#6d4c36" />
+<polygon points="85.2,509.0 112.2,509.0 111.2,502.5 104.8,499.5 92.8,499.5 86.2,502.5" fill="#5c3f2c" />
+<polygon points="134.8,515.5 167.8,515.5 168.2,509.0 134.2,509.0" fill="#f2f0ea" stroke="#00000022" stroke-width="1"/>
+<polygon points="135.2,509.0 167.2,509.0 166.2,498.0 159.8,491.8 142.8,491.8 136.2,498.0" fill="#6d4c36" />
+<polygon points="137.8,509.0 164.8,509.0 163.8,502.5 157.2,499.5 145.2,499.5 138.8,502.5" fill="#5c3f2c" />
 <polygon points="117.5,490.5 76.2,490.5 75.5,495.5 118.0,495.5" fill="#b3a37a" />
 <polygon points="132.5,490.5 173.8,490.5 174.5,495.5 132.0,495.5" fill="#b3a37a" />
 <polygon points="92.2,145.5 94.8,118.0 125.0,106.8 155.2,118.0 157.8,145.5" fill="#545840" />
@@ -42,7 +42,7 @@
 <ellipse cx="125.0" cy="86.8" rx="20.8" ry="28.8" fill="#c9b19a"/>
 <polygon points="103.5,85.5 106.2,65.5 125.0,56.8 143.8,65.5 146.5,85.5 135.0,73.0 115.0,73.0" fill="#2a2420" />
 <text x="125" y="549.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#222">Barbour · green SI hoodie, hood out</text>
-<text x="125" y="567.5" text-anchor="middle" font-size="12" fill="#555">khaki work pants · black GATs</text>
+<text x="125" y="567.5" text-anchor="middle" font-size="12" fill="#555">khaki work pants · brown GATs</text>
 <text x="125" y="585.5" text-anchor="middle" font-size="12" fill="#888">#1 the hero fit</text></g>
 <g transform="translate(0 0)">
 <polygon points="372.5,315.5 336.2,245.5 333.8,273.0 326.2,494.2 367.5,494.2" fill="#5f7fa6" />
@@ -50,12 +50,12 @@
 <polygon points="377.5,315.5 413.8,245.5 416.2,273.0 423.8,494.2 382.5,494.2" fill="#5f7fa6" />
 <polygon points="392.5,340.5 403.8,335.5 406.2,415.5 395.0,420.5" fill="#8aa6c6" opacity=".35"/>
 <polygon points="336.2,245.5 413.8,245.5 416.2,273.0 375.0,315.5 333.8,273.0" fill="#5f7fa6" />
-<polygon points="332.2,515.5 365.2,515.5 365.8,509.0 331.8,509.0" fill="#1a1a1a" stroke="#00000022" stroke-width="1"/>
-<polygon points="332.8,509.0 364.8,509.0 363.8,498.0 357.2,491.8 340.2,491.8 333.8,498.0" fill="#1e1e20" />
-<polygon points="335.2,509.0 362.2,509.0 361.2,502.5 354.8,499.5 342.8,499.5 336.2,502.5" fill="#161618" />
-<polygon points="384.8,515.5 417.8,515.5 418.2,509.0 384.2,509.0" fill="#1a1a1a" stroke="#00000022" stroke-width="1"/>
-<polygon points="385.2,509.0 417.2,509.0 416.2,498.0 409.8,491.8 392.8,491.8 386.2,498.0" fill="#1e1e20" />
-<polygon points="387.8,509.0 414.8,509.0 413.8,502.5 407.2,499.5 395.2,499.5 388.8,502.5" fill="#161618" />
+<polygon points="332.2,515.5 365.2,515.5 365.8,509.0 331.8,509.0" fill="#f2f0ea" stroke="#00000022" stroke-width="1"/>
+<polygon points="332.8,509.0 364.8,509.0 363.8,498.0 357.2,491.8 340.2,491.8 333.8,498.0" fill="#c9c9c6" />
+<polygon points="335.2,509.0 362.2,509.0 361.2,502.5 354.8,499.5 342.8,499.5 336.2,502.5" fill="#b5b5b1" />
+<polygon points="384.8,515.5 417.8,515.5 418.2,509.0 384.2,509.0" fill="#f2f0ea" stroke="#00000022" stroke-width="1"/>
+<polygon points="385.2,509.0 417.2,509.0 416.2,498.0 409.8,491.8 392.8,491.8 386.2,498.0" fill="#c9c9c6" />
+<polygon points="387.8,509.0 414.8,509.0 413.8,502.5 407.2,499.5 395.2,499.5 388.8,502.5" fill="#b5b5b1" />
 <polygon points="367.5,490.5 326.2,490.5 325.5,495.5 368.0,495.5" fill="#5f7fa6" />
 <polygon points="382.5,490.5 423.8,490.5 424.5,495.5 382.0,495.5" fill="#5f7fa6" />
 <line x1="355.0" y1="385.5" x2="342.5" y2="385.5" stroke="#eef2f6" stroke-width="1.6" stroke-linecap="round"/>
@@ -93,7 +93,7 @@
 <ellipse cx="375.0" cy="86.8" rx="20.8" ry="28.8" fill="#c9b19a"/>
 <polygon points="353.5,85.5 356.2,65.5 375.0,56.8 393.8,65.5 396.5,85.5 385.0,73.0 365.0,73.0" fill="#2a2420" />
 <text x="375" y="549.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#222">Barbour · grey crew · light blue shirt</text>
-<text x="375" y="567.5" text-anchor="middle" font-size="12" fill="#555">mid-blue distressed · black GATs</text>
+<text x="375" y="567.5" text-anchor="middle" font-size="12" fill="#555">mid-blue distressed · grey GATs</text>
 <text x="375" y="585.5" text-anchor="middle" font-size="12" fill="#888">#2 full layered look</text></g>
 <g transform="translate(0 0)">
 <polygon points="622.5,315.5 586.2,245.5 583.8,273.0 576.2,494.2 617.5,494.2" fill="#27344f" />
@@ -136,12 +136,12 @@
 <polygon points="877.5,315.5 913.8,245.5 916.2,273.0 923.8,494.2 882.5,494.2" fill="#27344f" />
 <polygon points="892.5,340.5 903.8,335.5 906.2,415.5 895.0,420.5" fill="#3e5070" opacity=".35"/>
 <polygon points="836.2,245.5 913.8,245.5 916.2,273.0 875.0,315.5 833.8,273.0" fill="#27344f" />
-<polygon points="832.2,515.5 865.2,515.5 865.8,509.0 831.8,509.0" fill="#1a1a1a" stroke="#00000022" stroke-width="1"/>
-<polygon points="832.8,509.0 864.8,509.0 863.8,498.0 857.2,491.8 840.2,491.8 833.8,498.0" fill="#1e1e20" />
-<polygon points="835.2,509.0 862.2,509.0 861.2,502.5 854.8,499.5 842.8,499.5 836.2,502.5" fill="#161618" />
-<polygon points="884.8,515.5 917.8,515.5 918.2,509.0 884.2,509.0" fill="#1a1a1a" stroke="#00000022" stroke-width="1"/>
-<polygon points="885.2,509.0 917.2,509.0 916.2,498.0 909.8,491.8 892.8,491.8 886.2,498.0" fill="#1e1e20" />
-<polygon points="887.8,509.0 914.8,509.0 913.8,502.5 907.2,499.5 895.2,499.5 888.8,502.5" fill="#161618" />
+<polygon points="832.2,515.5 865.2,515.5 865.8,509.0 831.8,509.0" fill="#f2f0ea" stroke="#00000022" stroke-width="1"/>
+<polygon points="832.8,509.0 864.8,509.0 863.8,498.0 857.2,491.8 840.2,491.8 833.8,498.0" fill="#6d4c36" />
+<polygon points="835.2,509.0 862.2,509.0 861.2,502.5 854.8,499.5 842.8,499.5 836.2,502.5" fill="#5c3f2c" />
+<polygon points="884.8,515.5 917.8,515.5 918.2,509.0 884.2,509.0" fill="#f2f0ea" stroke="#00000022" stroke-width="1"/>
+<polygon points="885.2,509.0 917.2,509.0 916.2,498.0 909.8,491.8 892.8,491.8 886.2,498.0" fill="#6d4c36" />
+<polygon points="887.8,509.0 914.8,509.0 913.8,502.5 907.2,499.5 895.2,499.5 888.8,502.5" fill="#5c3f2c" />
 <polygon points="867.5,490.5 826.2,490.5 825.5,495.5 868.0,495.5" fill="#27344f" />
 <polygon points="882.5,490.5 923.8,490.5 924.5,495.5 882.0,495.5" fill="#27344f" />
 <polygon points="842.2,145.5 844.8,118.0 875.0,106.8 905.2,118.0 907.8,145.5" fill="#545840" />
@@ -165,7 +165,7 @@
 <ellipse cx="875.0" cy="86.8" rx="20.8" ry="28.8" fill="#c9b19a"/>
 <polygon points="853.5,85.5 856.2,65.5 875.0,56.8 893.8,65.5 896.5,85.5 885.0,73.0 865.0,73.0" fill="#2a2420" />
 <text x="875" y="549.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#222">Grey crew (L) over green hoodie</text>
-<text x="875" y="567.5" text-anchor="middle" font-size="12" fill="#555">FRAME indigo · black GATs</text>
+<text x="875" y="567.5" text-anchor="middle" font-size="12" fill="#555">FRAME indigo · brown GATs</text>
 <text x="875" y="585.5" text-anchor="middle" font-size="12" fill="#888">#4 crew-over-hoodie</text></g>
 <g transform="translate(0 650)">
 <polygon points="122.5,315.5 86.2,245.5 83.8,273.0 76.2,494.2 117.5,494.2" fill="#9bb9d6" />
@@ -173,12 +173,12 @@
 <polygon points="127.5,315.5 163.8,245.5 166.2,273.0 173.8,494.2 132.5,494.2" fill="#9bb9d6" />
 <polygon points="142.5,340.5 153.8,335.5 156.2,415.5 145.0,420.5" fill="#cfdeec" opacity=".35"/>
 <polygon points="86.2,245.5 163.8,245.5 166.2,273.0 125.0,315.5 83.8,273.0" fill="#9bb9d6" />
-<polygon points="82.2,515.5 115.2,515.5 115.8,509.0 81.8,509.0" fill="#1a1a1a" stroke="#00000022" stroke-width="1"/>
-<polygon points="82.8,509.0 114.8,509.0 113.8,498.0 107.2,491.8 90.2,491.8 83.8,498.0" fill="#1e1e20" />
-<polygon points="85.2,509.0 112.2,509.0 111.2,502.5 104.8,499.5 92.8,499.5 86.2,502.5" fill="#161618" />
-<polygon points="134.8,515.5 167.8,515.5 168.2,509.0 134.2,509.0" fill="#1a1a1a" stroke="#00000022" stroke-width="1"/>
-<polygon points="135.2,509.0 167.2,509.0 166.2,498.0 159.8,491.8 142.8,491.8 136.2,498.0" fill="#1e1e20" />
-<polygon points="137.8,509.0 164.8,509.0 163.8,502.5 157.2,499.5 145.2,499.5 138.8,502.5" fill="#161618" />
+<polygon points="82.2,515.5 115.2,515.5 115.8,509.0 81.8,509.0" fill="#f2f0ea" stroke="#00000022" stroke-width="1"/>
+<polygon points="82.8,509.0 114.8,509.0 113.8,498.0 107.2,491.8 90.2,491.8 83.8,498.0" fill="#c9c9c6" />
+<polygon points="85.2,509.0 112.2,509.0 111.2,502.5 104.8,499.5 92.8,499.5 86.2,502.5" fill="#b5b5b1" />
+<polygon points="134.8,515.5 167.8,515.5 168.2,509.0 134.2,509.0" fill="#f2f0ea" stroke="#00000022" stroke-width="1"/>
+<polygon points="135.2,509.0 167.2,509.0 166.2,498.0 159.8,491.8 142.8,491.8 136.2,498.0" fill="#c9c9c6" />
+<polygon points="137.8,509.0 164.8,509.0 163.8,502.5 157.2,499.5 145.2,499.5 138.8,502.5" fill="#b5b5b1" />
 <polygon points="117.5,490.5 76.2,490.5 75.5,495.5 118.0,495.5" fill="#9bb9d6" />
 <polygon points="132.5,490.5 173.8,490.5 174.5,495.5 132.0,495.5" fill="#9bb9d6" />
 <line x1="105.0" y1="385.5" x2="92.5" y2="385.5" stroke="#eef2f6" stroke-width="1.6" stroke-linecap="round"/>
@@ -214,7 +214,7 @@
 <ellipse cx="125.0" cy="86.8" rx="20.8" ry="28.8" fill="#c9b19a"/>
 <polygon points="103.5,85.5 106.2,65.5 125.0,56.8 143.8,65.5 146.5,85.5 135.0,73.0 115.0,73.0" fill="#2a2420" />
 <text x="125" y="549.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#222">Barbour · grey cashmere ¼-zip</text>
-<text x="125" y="567.5" text-anchor="middle" font-size="12" fill="#555">light blue distressed · black GATs</text>
+<text x="125" y="567.5" text-anchor="middle" font-size="12" fill="#555">light blue distressed · grey GATs</text>
 <text x="125" y="585.5" text-anchor="middle" font-size="12" fill="#888">#5 clean top, worn denim</text></g>
 <g transform="translate(0 650)">
 <polygon points="372.5,315.5 336.2,245.5 333.8,273.0 326.2,494.2 367.5,494.2" fill="#9bb9d6" />
