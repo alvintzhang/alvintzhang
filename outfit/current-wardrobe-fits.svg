@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1320" font-family="Helvetica, Arial, sans-serif">
 <defs><pattern id="knit" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#4b4e50"/><circle cx="1.5" cy="1.5" r=".9" fill="#5a5d5f"/><circle cx="4.5" cy="4" r=".8" fill="#3f4244"/></pattern><pattern id="hb" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#5f6264"/><path d="M0 8 L4 0 M4 8 L8 0" stroke="#67696b" stroke-width="1"/></pattern><pattern id="hb2" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#53565a"/><path d="M0 8 L4 0 M4 8 L8 0" stroke="#5b5e61" stroke-width="1"/></pattern><pattern id="stripe" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#eef2f8"/><rect width="1.6" height="5" fill="#8fb0d6"/></pattern><pattern id="waffle" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#6f8db0"/><path d="M0 3 H6 M3 0 V6" stroke="#6482a6" stroke-width="1.2"/></pattern></defs>
 <rect width="1000" height="1320" fill="#f4f2ee"/>
-<text x="24" y="34" font-size="14" fill="#444">6'0" slim · updated: Sage Barbour + green Stone Island hoodie + only what you already own (no Uniqlo buys)</text>
+<text x="24" y="34" font-size="14" fill="#444">6'0" slim · updated: Sage Barbour + green Stone Island hoodie + what you own · no collared shirts, sweaters worn on their own</text>
 <g transform="translate(0 0)">
 <polygon points="122.5,315.5 86.2,245.5 83.8,273.0 76.2,494.2 117.5,494.2" fill="#4a3a2c" />
 <polygon points="127.5,315.5 163.8,245.5 166.2,273.0 173.8,494.2 132.5,494.2" fill="#4a3a2c" />
@@ -68,10 +68,6 @@
 <line x1="397.5" y1="340.5" x2="405.0" y2="340.5" stroke="#eef2f6" stroke-width="1.6" stroke-linecap="round"/>
 <polygon points="336.2,153.0 337.5,118.0 352.5,104.2 397.5,104.2 412.5,118.0 413.8,153.0" fill="#2c312d" />
 <polygon points="366.0,140.5 384.0,140.5 384.0,108.0 366.0,108.0" fill="#c9b19a" />
-<polygon points="375.0,143.0 353.8,133.0 325.5,141.8 323.0,180.5 323.0,305.5 427.0,305.5 427.0,180.5 424.5,141.8 396.2,133.0" fill="#b9cbe3" />
-<polygon points="323.0,296.8 427.0,296.8 427.0,305.5 323.0,305.5" fill="#b9cbe3" />
-<line x1="375.0" y1="143.0" x2="375.0" y2="305.5" stroke="#00000026" stroke-width="1.2" stroke-linecap="round"/>
-<polygon points="366.0,140.5 384.0,140.5 384.0,108.0 366.0,108.0" fill="#c9b19a" />
 <polygon points="375.0,143.0 353.8,133.0 324.3,141.8 321.8,180.5 321.8,305.5 428.2,305.5 428.2,180.5 425.7,141.8 396.2,133.0" fill="#8d9092" />
 <polygon points="321.8,296.8 428.2,296.8 428.2,305.5 321.8,305.5" fill="#808385" />
 <polygon points="355.0,138.0 353.8,118.0 368.8,115.5 375.0,135.5 381.2,115.5 396.2,118.0 395.0,138.0 375.0,145.5" fill="#808385" />
@@ -79,7 +75,6 @@
 <line x1="375.0" y1="145.5" x2="375.0" y2="195.5" stroke="#555" stroke-width="1.4" stroke-linecap="round"/>
 <line x1="375.0" y1="145.5" x2="368.5" y2="115.5" stroke="#555" stroke-width="1.2" stroke-linecap="round"/>
 <line x1="375.0" y1="145.5" x2="381.5" y2="115.5" stroke="#555" stroke-width="1.2" stroke-linecap="round"/>
-<polygon points="372.5,151.8 356.2,136.8 350.5,140.5 362.5,159.2" fill="#b9cbe3" stroke="#00000030" stroke-width="0.8"/><polygon points="377.5,151.8 393.8,136.8 399.5,140.5 387.5,159.2" fill="#b9cbe3" stroke="#00000030" stroke-width="0.8"/>
 <polygon points="355.0,134.2 321.2,141.8 315.6,180.5 315.6,325.5 357.5,325.5 358.8,230.5 358.8,163.0" fill="#353b36" /><polygon points="395.0,134.2 428.8,141.8 434.4,180.5 434.4,325.5 392.5,325.5 391.2,230.5 391.2,163.0" fill="#353b36" />
 <polygon points="353.8,268.0 316.8,268.0 316.8,285.5 353.8,285.5" fill="#2e332f" />
 <polygon points="353.8,285.5 316.8,285.5 316.8,318.0 353.8,318.0" fill="#323834" />
@@ -98,9 +93,9 @@
 <ellipse cx="435.7" cy="329.2" rx="9.5" ry="17.5" fill="#c9b19a"/>
 <ellipse cx="375.0" cy="86.8" rx="20.8" ry="28.8" fill="#c9b19a"/>
 <polygon points="353.5,85.5 356.2,65.5 375.0,56.8 393.8,65.5 396.5,85.5 385.0,73.0 365.0,73.0" fill="#2a2420" />
-<text x="375" y="549.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#222">Barbour · cashmere ¼-zip · blue shirt</text>
+<text x="375" y="549.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#222">Barbour · cashmere ¼-zip</text>
 <text x="375" y="567.5" text-anchor="middle" font-size="12" fill="#555">mid-blue distressed · brown GATs</text>
-<text x="375" y="585.5" text-anchor="middle" font-size="12" fill="#888">#2 sharp but easy</text></g>
+<text x="375" y="585.5" text-anchor="middle" font-size="12" fill="#888">#2 relaxed, textured</text></g>
 <g transform="translate(0 0)">
 <polygon points="622.5,315.5 586.2,245.5 583.8,273.0 576.2,494.2 617.5,494.2" fill="#9bb9d6" />
 <polygon points="607.5,340.5 596.2,335.5 593.8,415.5 605.0,420.5" fill="#cfdeec" opacity=".35"/>
@@ -125,13 +120,9 @@
 <line x1="647.5" y1="340.5" x2="655.0" y2="340.5" stroke="#eef2f6" stroke-width="1.6" stroke-linecap="round"/>
 <polygon points="586.2,153.0 587.5,118.0 602.5,104.2 647.5,104.2 662.5,118.0 663.8,153.0" fill="#2c312d" />
 <polygon points="616.0,140.5 634.0,140.5 634.0,108.0 616.0,108.0" fill="#c9b19a" />
-<polygon points="625.0,143.0 603.8,133.0 575.5,141.8 573.0,180.5 573.0,310.0 677.0,310.0 677.0,180.5 674.5,141.8 646.2,133.0" fill="#f3f3f1" />
-<polygon points="573.0,301.2 677.0,301.2 677.0,310.0 573.0,310.0" fill="#f3f3f1" />
-<line x1="625.0" y1="143.0" x2="625.0" y2="310.0" stroke="#00000026" stroke-width="1.2" stroke-linecap="round"/>
 <polygon points="625.0,143.0 603.8,133.0 573.6,141.8 571.1,180.5 571.1,303.8 678.9,303.8 678.9,180.5 676.4,141.8 646.2,133.0" fill="#1f2638" />
 <polygon points="571.1,295.0 678.9,295.0 678.9,303.8 571.1,303.8" fill="#181e2d" />
 <polygon points="607.5,130.5 615.0,138.0 625.0,140.5 635.0,138.0 642.5,130.5 648.8,134.2 637.5,145.5 625.0,148.0 612.5,145.5 601.2,134.2" fill="#181e2d" />
-<polygon points="622.5,151.8 606.2,136.8 600.5,140.5 612.5,159.2" fill="#f3f3f1" stroke="#00000030" stroke-width="0.8"/><polygon points="627.5,151.8 643.8,136.8 649.5,140.5 637.5,159.2" fill="#f3f3f1" stroke="#00000030" stroke-width="0.8"/>
 <polygon points="605.0,134.2 571.2,141.8 565.6,180.5 565.6,325.5 607.5,325.5 608.8,230.5 608.8,163.0" fill="#353b36" /><polygon points="645.0,134.2 678.8,141.8 684.4,180.5 684.4,325.5 642.5,325.5 641.2,230.5 641.2,163.0" fill="#353b36" />
 <polygon points="603.8,268.0 566.8,268.0 566.8,285.5 603.8,285.5" fill="#2e332f" />
 <polygon points="603.8,285.5 566.8,285.5 566.8,318.0 603.8,318.0" fill="#323834" />
@@ -150,9 +141,9 @@
 <ellipse cx="685.7" cy="329.2" rx="9.5" ry="17.5" fill="#c9b19a"/>
 <ellipse cx="625.0" cy="86.8" rx="20.8" ry="28.8" fill="#c9b19a"/>
 <polygon points="603.5,85.5 606.2,65.5 625.0,56.8 643.8,65.5 646.5,85.5 635.0,73.0 615.0,73.0" fill="#2a2420" />
-<text x="625" y="549.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#222">Barbour · navy crew · white shirt</text>
+<text x="625" y="549.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#222">Barbour · navy crew</text>
 <text x="625" y="567.5" text-anchor="middle" font-size="12" fill="#555">light blue distressed · brown GATs</text>
-<text x="625" y="585.5" text-anchor="middle" font-size="12" fill="#888">#3 warm classic</text></g>
+<text x="625" y="585.5" text-anchor="middle" font-size="12" fill="#888">#3 simple, easy</text></g>
 <g transform="translate(0 0)">
 <polygon points="872.5,315.5 836.2,245.5 833.8,273.0 826.2,494.2 867.5,494.2" fill="#232325" />
 <polygon points="857.5,340.5 846.2,335.5 843.8,415.5 855.0,420.5" fill="#3d3d40" opacity=".35"/>
@@ -308,9 +299,6 @@
 <polygon points="617.5,490.5 576.2,490.5 575.5,495.5 618.0,495.5" fill="#232325" />
 <polygon points="632.5,490.5 673.8,490.5 674.5,495.5 632.0,495.5" fill="#232325" />
 <polygon points="616.0,140.5 634.0,140.5 634.0,108.0 616.0,108.0" fill="#c9b19a" />
-<polygon points="625.0,143.0 603.8,133.0 575.5,141.8 573.0,180.5 573.0,305.5 677.0,305.5 677.0,180.5 674.5,141.8 646.2,133.0" fill="#b9cbe3" />
-<polygon points="573.0,296.8 677.0,296.8 677.0,305.5 573.0,305.5" fill="#b9cbe3" />
-<line x1="625.0" y1="143.0" x2="625.0" y2="305.5" stroke="#00000026" stroke-width="1.2" stroke-linecap="round"/>
 <polygon points="625.0,143.0 603.8,133.0 574.3,141.8 571.8,180.5 571.8,305.5 678.2,305.5 678.2,180.5 675.7,141.8 646.2,133.0" fill="#8d9092" />
 <polygon points="571.8,296.8 678.2,296.8 678.2,305.5 571.8,305.5" fill="#808385" />
 <polygon points="605.0,138.0 603.8,118.0 618.8,115.5 625.0,135.5 631.2,115.5 646.2,118.0 645.0,138.0 625.0,145.5" fill="#808385" />
@@ -320,14 +308,13 @@
 <line x1="625.0" y1="145.5" x2="631.5" y2="115.5" stroke="#555" stroke-width="1.2" stroke-linecap="round"/>
 <polygon points="581.8,140.5 568.0,158.0 558.0,308.0 584.3,310.5 583.0,195.5" fill="#878a8c" /><polygon points="668.2,140.5 682.0,158.0 692.0,308.0 665.7,310.5 667.0,195.5" fill="#878a8c" />
 <polygon points="558.0,308.0 584.3,310.5 584.5,318.0 558.3,315.5" fill="#808385" /><polygon points="692.0,308.0 665.7,310.5 665.5,318.0 691.7,315.5" fill="#808385" />
-<polygon points="622.5,151.8 606.2,136.8 600.5,140.5 612.5,159.2" fill="#b9cbe3" stroke="#00000030" stroke-width="0.8"/><polygon points="627.5,151.8 643.8,136.8 649.5,140.5 637.5,159.2" fill="#b9cbe3" stroke="#00000030" stroke-width="0.8"/>
 <ellipse cx="570.5" cy="329.2" rx="9.5" ry="17.5" fill="#c9b19a"/>
 <ellipse cx="679.5" cy="329.2" rx="9.5" ry="17.5" fill="#c9b19a"/>
 <ellipse cx="625.0" cy="86.8" rx="20.8" ry="28.8" fill="#c9b19a"/>
 <polygon points="603.5,85.5 606.2,65.5 625.0,56.8 643.8,65.5 646.5,85.5 635.0,73.0 615.0,73.0" fill="#2a2420" />
-<text x="625" y="549.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#222">Cashmere ¼-zip · light blue shirt</text>
+<text x="625" y="549.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#222">Cashmere ¼-zip over a tee</text>
 <text x="625" y="567.5" text-anchor="middle" font-size="12" fill="#555">black jeans · grey GATs</text>
-<text x="625" y="585.5" text-anchor="middle" font-size="12" fill="#888">#7 date night</text></g>
+<text x="625" y="585.5" text-anchor="middle" font-size="12" fill="#888">#7 date night, relaxed</text></g>
 <g transform="translate(0 650)">
 <polygon points="872.5,315.5 836.2,245.5 833.8,273.0 826.2,494.2 867.5,494.2" fill="#5f7fa6" />
 <polygon points="857.5,340.5 846.2,335.5 843.8,415.5 855.0,420.5" fill="#8aa6c6" opacity=".35"/>
